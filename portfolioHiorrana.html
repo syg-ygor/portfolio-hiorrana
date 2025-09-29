@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portfólio de [Seu Nome], especialista em marketing digital, com foco em estratégias e resultados.">
+  <title>Portfólio - [Seu Nome]</title>
+
+  <!-- Fonte moderna -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #770077;
+      --secondary: #ff00f2;
+      --background: #f8f9fa;
+      --text: #333;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--background);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      font-weight: 700;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 2em;
+      color: var(--primary);
+      text-align: center;
+      margin-bottom: 40px;
+      position: relative;
+    }
+
+    h2::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: var(--secondary);
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    .bio p {
+      font-size: 1.1em;
+      color: #555;
+      text-align: center;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .project-card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .project-card h3 {
+      font-size: 1.4em;
+      margin-bottom: 10px;
+      color: var(--primary);
+    }
+
+    .project-card p {
+      font-size: 0.95em;
+      color: #555;
+    }
+
+    .testimonials {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      border-radius: 15px;
+      padding: 60px 20px;
+      margin-top: 50px;
+    }
+
+    .testimonials blockquote {
+      font-size: 1.2em;
+      font-style: italic;
+      max-width: 800px;
+      margin: auto;
+      opacity: 0.95;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      font-size: 1.1em;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .contact a {
+      background: var(--primary);
+      color: white;
+      font-size: 1.1em;
+      text-decoration: none;
+      padding: 12px 30px;
+      border-radius: 30px;
+      transition: background 0.3s ease;
+      display: inline-block;
+    }
+
+    .contact a:hover {
+      background: var(--secondary);
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 20px;">
+      <img src="./perfil.jpg" alt="Foto de Perfil"
+        style="width: 150px; height: 150px; border-radius: 50%; border: 4px solid white; object-fit: cover; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
+      <div>
+        <h1>Hiorrana Henz Marcelino da Silva</h1>
+        <h3>Transformando Ideias em Resultados</h3>
+        <p>Marketing Estratégico | Trade Marketing | Design Criativo</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="bio">
+    <h2>Sobre Mim</h2>
+    <p>Sou especialista em marketing estratégico e design criativo, apaixonada por transformar ideias em campanhas de
+      impacto. Meu foco é unir criatividade e análise de dados para gerar resultados consistentes e memoráveis.</p>
+  </section>
+
+  <section id="habilidades" style="padding: 40px 20px; background: #fff;">
+    <h2 style="text-align: center; font-size: 28px; margin-bottom: 30px; color: #333;">
+      🛠️ Habilidades
+    </h2>
+
+    <div
+      style="max-width: 800px; margin: 0 auto; display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+
+      <div
+        style="background: #f0f8ff; padding: 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center;">
+        <img src="https://iaacademy.club/wp-content/uploads/2023/10/canva.png" alt="Canva Logo"
+          style="width: 60px; margin-bottom: 10px;">
+        <h3 style="margin: 0 0 10px; color: #444;">Canva</h3>
+        <p style="margin: 0; color: #777;">Design gráfico e criação de conteúdos visuais para redes sociais e campanhas.
+        </p>
+      </div>
+
+      <div
+        style="background: #fff0f5; padding: 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center;">
+        <img src="https://static.vecteezy.com/system/resources/previews/067/065/640/non_2x/capcut-logo-square-rounded-capcut-logo-capcut-logo-free-download-free-png.png" alt="CapCut Logo"
+          style="width: 60px; margin-bottom: 10px;">
+        <h3 style="margin: 0 0 10px; color: #444;">CapCut</h3>
+        <p style="margin: 0; color: #777;">Edição de vídeos criativos, reels e conteúdos dinâmicos para redes sociais.
+        </p>
+      </div>
+
+      <div
+        style="background: #f5fff0; padding: 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center;">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Adobe_Illustrator_CC_icon.svg"
+          alt="Illustrator Logo" style="width: 60px; margin-bottom: 10px;">
+        <h3 style="margin: 0 0 10px; color: #444;">Adobe Illustrator</h3>
+        <p style="margin: 0; color: #777;">Criação de ilustrações, logos e identidade visual profissional.</p>
+      </div>
+
+      <div
+        style="background: #f5fff0; padding: 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center;">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt__gdZwhO3aSPCNy6b8HwnR5E5AARVCA1wQ&s"
+          alt="Excel Logo" style="width: 60px; margin-bottom: 10px;">
+        <h3 style="margin: 0 0 10px; color: #444;">Excel</h3>
+        <p style="margin: 0; color: #777;">Criação de tabelas dinâmicas e dashboards completos e analíticos.</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section id="formacao" style="padding: 40px 20px; background: #f9f9f9;">
+    <h2 style="text-align: center; font-size: 28px; margin-bottom: 30px; color: #333;">
+      📚 Certificações & Formação Acadêmica
+    </h2>
+
+    <div style="max-width: 800px; margin: 0 auto; display: grid; gap: 20px;">
+
+      <div style="background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+        <h3 style="margin: 0; color: #444;">Graduação em Marketing</h3>
+        <p style="margin: 5px 0; color: #777;">Unisinos – Conclusão: 2027</p>
+      </div>
+
+      <div style="background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+        <h3 style="margin: 0; color: #444;">Comportamento do consumidor</h3>
+        <p style="margin: 5px 0; color: #777;">Unisinos – 2025</p>
+      </div>
+
+      <div style="background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+        <h3 style="margin: 0; color: #444;">Excel Avançado | Indicadores Estratégicos</h3>
+        <p style="margin: 5px 0; color: #777;">Udemy – 2024</p>
+      </div>
+
+
+    </div>
+  </section>
+
+  <section>
+    <h2>Projetos e Resultados</h2>
+    <div class="projects">
+      <div class="project-card">
+        <img src="./dermos.png" alt="Projeto 2">
+        <h3>Panvel Farmácias</h3>
+        <p><strong>Desafio:</strong> A meta era vender R$ 12 mil em dermocosméticos, mas a loja alcançava apenas R$ 4
+          mil.<br>
+          <strong>Solução:</strong> Foram analisados os itens mais procurados, ajustado o estoque conforme a demanda e
+          criada uma dinâmica de incentivo com bonificação para o funcionário que mais vendesse dermocosméticos.<br>
+          <strong>Resultados:</strong> A loja superou a meta, alcançando R$ 21 mil em vendas, e desde então passou a
+          manter o desempenho acima das metas estabelecidas.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <img src="./dajana2.jpg" alt="Projeto 2">
+        <h3>Projeto personalizado para uma confeitaria local</h3>
+        <p><strong>Desafio:</strong> Aumentar o número de vendas no Ifood para uma confeiteira local<br>
+          <strong>Solução:</strong> Reajustar o cardápio com base nos indicadores da loja, analisando localização,
+          estações do ano, preços e épocas comemorativas.
+        </p>
+        <strong>Resultados:</strong> As vendas subiram 210%, além de aumentar o número de seguidores nas redes sociais
+        sigficativamente.</p>
+      </div>
+
+      <div class="project-card">
+        <img src="./aurora.jpg" alt="Projeto 3">
+        <h3>Artes e Projetos para eventos | Freelances</h3>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="contact">
+    <h2>Entre em Contato</h2>
+    <p>Vamos conversar sobre como posso ajudar sua marca a crescer?</p>
+    <a>📩 hiorranapinho@gmail.com</a>
+    <a>📱 51 99185-9385</a>
+  </section>
+
+
+</body>
+
+</html>
